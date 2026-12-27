@@ -233,4 +233,6 @@ For runs with overview footage, a driver view and navigation traces, [the review
 
 ## License
 
+Copyright © 2025 [Li Minjian](https://github.com/yaxley233).
+
 Project code is available under the [MIT License](LICENSE). Third-party software, weights and scene assets retain their respective terms.
