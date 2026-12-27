@@ -1,0 +1,39 @@
+{
+  "raw": "assets/trajectory/dataset/recordings",
+  "dataset": "assets/trajectory/dataset/dataset.json",
+  "dino_repo": "runtime/facebookresearch_dinov3_adc254450203739c8149213a7a69d8d905b4fcfa",
+  "dino_weights": "runtime/dinov3_vitb16_pretrain_lvd1689m-73cec8be.pth",
+  "dino_sha256": "73cec8be7427c8655ceced13ce62f6e20a1fa90d1b4d4a550df17a1144081a7c",
+  "seed": 20261008,
+  "epochs": 20,
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "sampling": {
+    "budget": 16384,
+    "seed": 20261010,
+    "task_height_m": 3.0,
+    "priority_fraction": 0.8,
+    "detail_voxel_m": 0.1
+  },
+  "reference": "assets/understory/e2e",
+  "features": "assets/spatial_pipeline/e2e/features",
+  "validation_session": "20260927-154604-82fc114b",
+  "point_limit": 150000,
+  "timing_frames": [
+    "000007",
+    "000049",
+    "000067",
+    "000201"
+  ],
+  "figure_frames": [
+    "000007",
+    "000067"
+  ],
+  "warmup": 2,
+  "repeats": 5,
+  "variants": [
+    "full"
+  ],
+  "schema": "full-native-two-split-semantics-v1",
+  "date": "2026-10-13"
+}

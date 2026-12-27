@@ -1,0 +1,143 @@
+{
+  "schema": "hercules-render-labels-v3",
+  "map": "/Game/HerculesResearch/Maps/RuralAustralia_Hero",
+  "classes": [
+    "unknown",
+    "soil",
+    "grass",
+    "gravel",
+    "rock",
+    "trunk",
+    "foliage",
+    "deadwood",
+    "litter",
+    "water",
+    "snow",
+    "mud",
+    "shrub",
+    "small_rock",
+    "fence",
+    "road",
+    "ground_debris",
+    "fallen_branch",
+    "dry_herb",
+    "sky",
+    "vehicle",
+    "roadside",
+    "animal",
+    "tree_canopy"
+  ],
+  "landscape_layers": {
+    "Dirt": "soil",
+    "Grass": "grass",
+    "Stones": "rock",
+    "Gravel": "gravel",
+    "Leaves": "litter",
+    "Roadside": "roadside"
+  },
+  "landscape_parameter_prefix": "LandscapeLayer_",
+  "material_rules": [
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_02_A.",
+      "class": "fallen_branch"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_02_B.",
+      "class": "fallen_branch"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_02_C.",
+      "class": "fallen_branch"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_02_D.",
+      "class": "fallen_branch"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_02_F.",
+      "class": "fallen_branch"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_01_N.",
+      "class": "litter"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_01_O.",
+      "class": "litter"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_01_P.",
+      "class": "litter"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_01_",
+      "class": "dry_herb"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_02_",
+      "class": "litter"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_03_",
+      "class": "ground_debris"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_04_",
+      "class": "small_rock"
+    },
+    {
+      "mesh_contains": "/Scatter/SM_Scatter_05.",
+      "class": "grass"
+    },
+    {
+      "mesh_contains": "/Vegetation/GrassTree_",
+      "class": "shrub"
+    },
+    {
+      "mesh_contains": "/Rocks/Rock_S_",
+      "class": "small_rock"
+    },
+    {
+      "mesh_contains": "/Props/Fence_",
+      "class": "fence"
+    },
+    {
+      "mesh_contains": "/Props/Road_",
+      "class": "road"
+    },
+    {
+      "mesh_contains": "/Vegetation/Tree_",
+      "material_suffixes": [
+        "_Base",
+        "_Tile"
+      ],
+      "class": "trunk"
+    },
+    {
+      "mesh_contains": "/Vegetation/Tree_",
+      "material_suffixes": [
+        "_Leaves"
+      ],
+      "class": "foliage"
+    },
+    {
+      "mesh_contains": "/Vegetation/Log_",
+      "class": "deadwood"
+    },
+    {
+      "mesh_contains": "/StaticMeshes/Rocks/",
+      "class": "rock"
+    },
+    {
+      "mesh_contains": "/Vegetation/GrassTree_",
+      "class": "foliage"
+    }
+  ],
+  "quality_gate": {
+    "near_range_m": 20,
+    "max_near_unknown_fraction": 0.01,
+    "max_near_depth_mismatch_fraction": 0.01,
+    "depth_absolute_tolerance_m": 0.01,
+    "depth_relative_tolerance": 0.0001
+  }
+}

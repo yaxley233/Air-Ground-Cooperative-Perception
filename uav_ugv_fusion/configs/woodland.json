@@ -1,0 +1,1082 @@
+{
+  "schema": "offroad-short-navigation-v1",
+  "default_selection": {
+    "route": "origin",
+    "mode": "cooperative",
+    "profile": "field",
+    "assistance": "aircraft"
+  },
+  "profiles": {
+    "field": {
+      "max_speed_m_s": 5.0,
+      "repair_only_on_stall": true
+    }
+  },
+  "assistance": {
+    "periodic": {},
+    "aircraft": {
+      "sender_payload": "local_navigation"
+    }
+  },
+  "routes": {
+    "origin": {
+      "spawn": {
+        "Husky1": {
+          "X": 0,
+          "Y": 0,
+          "Z": -0.3
+        },
+        "Drone1": {
+          "X": -3.4859695434570312,
+          "Y": -1.4949417114257812,
+          "Z": -0.900997565984726
+        }
+      },
+      "goals_world_xyz_m": [
+        [
+          -91.87955942656181,
+          -113.29814696230724,
+          -0.6302236938476562
+        ],
+        [
+          -76.37857489886434,
+          -111.8130260561331,
+          -0.551306266784668
+        ],
+        [
+          -62.377590371166896,
+          -111.82790514995895,
+          -0.43264862060546877
+        ]
+      ],
+      "goal_offsets_body_xy_m": [
+        [
+          15.496583777486464,
+          0.4805503062644618
+        ],
+        [
+          30.997568305183933,
+          1.9656712124386075
+        ],
+        [
+          44.99855283288138,
+          1.9507921186127533
+        ]
+      ],
+      "mission_contract": {
+        "route_id": "origin",
+        "goals": 3,
+        "goal_tolerance_xy_m": 1.0,
+        "nominal_polyline_length_m": 45.07699074107643,
+        "layout_revision": "original_short",
+        "total_scope": "Sequential stops on the selected route."
+      }
+    },
+    "site_03": {
+      "spawn": {
+        "Husky1": {
+          "X": 257.37794494628906,
+          "Y": 33.78523254394531,
+          "Z": -2.3797577929496763,
+          "Yaw": 270
+        },
+        "Drone1": {
+          "X": 258.8631286621094,
+          "Y": 31.74805450439453,
+          "Z": -2.9592542552948,
+          "Yaw": 270
+        }
+      },
+      "goals_world_xyz_m": [
+        [
+          149.5,
+          -93.5,
+          -3.097945251464844
+        ],
+        [
+          149.0,
+          -109.0,
+          -2.625443420410156
+        ]
+      ],
+      "goal_offsets_body_xy_m": [
+        [
+          13.455665122717619,
+          -0.4825563672929977
+        ],
+        [
+          28.95566512271762,
+          -0.9825563672929949
+        ]
+      ],
+      "mission_contract": {
+        "route_id": "site_03",
+        "goals": 2,
+        "goal_tolerance_xy_m": 1.0,
+        "nominal_polyline_length_m": 28.972377646653698,
+        "layout_revision": "original_short",
+        "total_scope": "Sequential stops on the selected route."
+      }
+    },
+    "site_05": {
+      "spawn": {
+        "Husky1": {
+          "X": -42.62205505371094,
+          "Y": 153.7852325439453,
+          "Z": -1.4728432726860041,
+          "Yaw": 90
+        },
+        "Drone1": {
+          "X": -45.62205505371094,
+          "Y": 154.7852325439453,
+          "Z": -3.122843272686005,
+          "Yaw": 90
+        }
+      },
+      "goals_world_xyz_m": [
+        [
+          -151.0,
+          51.5,
+          -1.629116973876953
+        ],
+        [
+          -150.0,
+          69.5,
+          -0.9494568634033204
+        ],
+        [
+          -150.0,
+          85.0,
+          -1.3987710571289063
+        ]
+      ],
+      "goal_offsets_body_xy_m": [
+        [
+          11.47206724435091,
+          0.9999547148072458
+        ],
+        [
+          29.47206724435091,
+          -4.5285192753013486e-05
+        ],
+        [
+          44.97206724435091,
+          -4.528519275206438e-05
+        ]
+      ],
+      "mission_contract": {
+        "route_id": "site_05",
+        "goals": 3,
+        "goal_tolerance_xy_m": 1.0,
+        "nominal_polyline_length_m": 45.043321334827425,
+        "layout_revision": "original_short",
+        "total_scope": "Sequential stops on the selected route."
+      }
+    }
+  },
+  "engine_settings": {
+    "SeeDocsAt": "https://lunarlab-gatech.github.io/HERCULES/settings/",
+    "SettingsVersion": 2.0,
+    "SimMode": "Hero",
+    "ClockType": "SteppableClock",
+    "ClockSpeed": 1,
+    "ViewMode": "Fpv",
+    "RpcEnabled": true,
+    "SubWindows": [
+      {
+        "WindowID": 0,
+        "VehicleName": "Husky1",
+        "CameraName": "front_center",
+        "ImageType": 0,
+        "Visible": false
+      },
+      {
+        "WindowID": 1,
+        "VehicleName": "Drone1",
+        "CameraName": "bottom_center",
+        "ImageType": 0,
+        "Visible": false
+      },
+      {
+        "WindowID": 2,
+        "VehicleName": "Drone1",
+        "CameraName": "front_pilot",
+        "ImageType": 0,
+        "Visible": false
+      }
+    ],
+    "Vehicles": {
+      "Husky1": {
+        "VehicleType": "CPHusky",
+        "IsFpvVehicle": true,
+        "Cameras": {
+          "fpv": {
+            "X": -7.0,
+            "Y": -6.0,
+            "Z": -5.0,
+            "Roll": 0,
+            "Pitch": -25.0,
+            "Yaw": 40.0,
+            "CaptureSettings": [
+              {
+                "ImageType": 0,
+                "Width": 1280,
+                "Height": 720,
+                "FOV_Degrees": 90,
+                "MotionBlurAmount": 0
+              }
+            ]
+          },
+          "front_center": {
+            "X": 0.5,
+            "Y": 0,
+            "Z": -0.5,
+            "Roll": 0,
+            "Pitch": 0,
+            "Yaw": 0,
+            "CaptureSettings": [
+              {
+                "ImageType": 0,
+                "Width": 1504,
+                "Height": 960,
+                "FOV_Degrees": 90,
+                "MotionBlurAmount": 0
+              },
+              {
+                "ImageType": 1,
+                "Width": 1504,
+                "Height": 960,
+                "FOV_Degrees": 90
+              },
+              {
+                "ImageType": 5,
+                "Width": 1504,
+                "Height": 960,
+                "FOV_Degrees": 90
+              }
+            ]
+          }
+        },
+        "Sensors": {
+          "Imu": {
+            "SensorType": 2,
+            "Enabled": true
+          },
+          "Gps": {
+            "SensorType": 3,
+            "Enabled": true
+          },
+          "LidarSensor1": {
+            "SensorType": 6,
+            "Enabled": true,
+            "NumberOfChannels": 32,
+            "Range": 50,
+            "RotationsPerSecond": 10,
+            "MeasurementsPerCycle": 501,
+            "UpdateFrequency": 10,
+            "HorizontalFOVStart": -45,
+            "HorizontalFOVEnd": 45,
+            "VerticalFOVUpper": 15,
+            "VerticalFOVLower": -16,
+            "X": 0,
+            "Y": 0,
+            "Z": -0.95,
+            "Roll": 0,
+            "Pitch": 0,
+            "Yaw": 0,
+            "GenerateNoise": false,
+            "DrawDebugPoints": false,
+            "SurfaceBackend": "raster",
+            "SurfaceResolution": 1024
+          }
+        }
+      },
+      "Drone1": {
+        "VehicleType": "SimpleFlight",
+        "DefaultVehicleState": "Armed",
+        "IsFpvVehicle": false,
+        "Cameras": {
+          "front_pilot": {
+            "X": 0.15,
+            "Y": 0,
+            "Z": 0,
+            "Roll": 0,
+            "Pitch": -10,
+            "Yaw": 0,
+            "CaptureSettings": [
+              {
+                "ImageType": 0,
+                "Width": 960,
+                "Height": 540,
+                "FOV_Degrees": 100,
+                "MotionBlurAmount": 0
+              }
+            ]
+          },
+          "bottom_center": {
+            "X": 0,
+            "Y": 0,
+            "Z": 0.15,
+            "Roll": 0,
+            "Pitch": -15,
+            "Yaw": 0,
+            "CaptureSettings": [
+              {
+                "ImageType": 0,
+                "Width": 1504,
+                "Height": 960,
+                "FOV_Degrees": 90,
+                "MotionBlurAmount": 0
+              },
+              {
+                "ImageType": 1,
+                "Width": 1504,
+                "Height": 960,
+                "FOV_Degrees": 90
+              },
+              {
+                "ImageType": 5,
+                "Width": 1504,
+                "Height": 960,
+                "FOV_Degrees": 90
+              }
+            ]
+          }
+        },
+        "Sensors": {
+          "Imu": {
+            "SensorType": 2,
+            "Enabled": true
+          },
+          "Gps": {
+            "SensorType": 3,
+            "Enabled": true
+          },
+          "LidarSensor1": {
+            "SensorType": 6,
+            "Enabled": true,
+            "NumberOfChannels": 128,
+            "Range": 80,
+            "RotationsPerSecond": 10,
+            "MeasurementsPerCycle": 1024,
+            "UpdateFrequency": 10,
+            "HorizontalFOVStart": 0,
+            "HorizontalFOVEnd": 360,
+            "VerticalFOVUpper": 30,
+            "VerticalFOVLower": -60,
+            "X": 0,
+            "Y": 0,
+            "Z": -0.15,
+            "Roll": 0,
+            "Pitch": 0,
+            "Yaw": 0,
+            "GenerateNoise": false,
+            "DrawDebugPoints": false,
+            "SurfaceBackend": "raster",
+            "SurfaceResolution": 1024
+          }
+        }
+      }
+    }
+  },
+  "mapping": {
+    "seed": 20261008,
+    "semantic_root": "assets/semantic_navigation/current_v2",
+    "semantic_config": "configs/fullpoint/config.json",
+    "surface_library": "runtime/offroad/libsurface_evidence.so",
+    "map_capacity": 4000000,
+    "ground_sensor_model": "camera_visible_lidar"
+  },
+  "navigation": {
+    "scene_map": "/Game/HerculesResearch/Maps/RuralAustralia_Hero",
+    "small_rock_collision_policy": "sensor_only",
+    "seed": 20261013,
+    "max_wall_s": 240,
+    "goal_tolerance_m": 1.0,
+    "max_frames": 5000,
+    "map_age_limit_s": 2.0,
+    "ground": {
+      "grid_m": 0.25,
+      "grid_radius_m": 25.0,
+      "car_radius_m": 0.55,
+      "car_height_m": 1.15,
+      "step_m": 0.25,
+      "unknown_cost": 4.0,
+      "flexible_classes": [
+        2,
+        8,
+        13,
+        16,
+        17,
+        18
+      ],
+      "class_cost": [
+        3,
+        0.1,
+        0.35,
+        0.2,
+        3,
+        4,
+        0.8,
+        2,
+        0.2,
+        4,
+        1,
+        1,
+        0.8,
+        0.35,
+        4,
+        0.05,
+        0.3,
+        0.35,
+        0.35,
+        3,
+        4,
+        0.15,
+        4,
+        1
+      ],
+      "planner_library": "runtime/navigation/libnavigation_batch.so",
+      "world_aligned_grid": true,
+      "surface_workers": 4,
+      "traversability_rule": "design_v4",
+      "terrain_cell_m": 0.5,
+      "terrain_support_radius_m": 1.5,
+      "terrain_anchor_margin_m": 0.25,
+      "terrain_inlier_m": 0.15,
+      "terrain_rms_m": 0.12,
+      "obstacle_min_surfaces": 2,
+      "single_surface_hard_m": 0.5,
+      "uncertain_obstacle_cost": 6.0,
+      "max_terrain_grade": 0.7,
+      "rigid_contact_height_m": 0.12,
+      "soft_object_max_height_m": 0.25,
+      "obstacle_inflation_m": 0.55,
+      "obstacle_soft_margin_m": 0.375,
+      "passable_object_classes": [
+        13,
+        16,
+        17
+      ],
+      "fast_terrain": true,
+      "terrain_library": "runtime/navigation/libnavigation_terrain_v2.so",
+      "bounded_terrain_query": true,
+      "bounded_goal_frontier": true,
+      "continuous_ramp_ground": true,
+      "ramp_verify_body_rays": true,
+      "precise_goal_region": true,
+      "clearance_cost_per_m": 6.0,
+      "low_vegetation": {
+        "wheel_diameter_m": 0.3,
+        "thin_top_m": 0.5,
+        "thin_section_m": 0.12,
+        "caution_cost": 3.0,
+        "leaf_and_stem": true,
+        "stem_section_m": 0.18,
+        "woody_sections": {
+          "support_radius_m": 1.25,
+          "support_cells": 2,
+          "max_section_m": 0.25,
+          "max_top_m": 0.85,
+          "nearest_herb_m": 0.32,
+          "second_herb_m": 0.43,
+          "rigid_height_m": 1.15,
+          "rigid_guard_m": 1.25,
+          "opposite_ground_m": 0.35,
+          "opposite_herb_m": 0.5,
+          "opposite_fine_m": 0.25,
+          "terrain_agreement_m": 0.2,
+          "range_m": 10.5,
+          "route_corridor": {
+            "half_width_m": 3.0,
+            "max_path_offset_m": 1.5,
+            "max_age_s": 1.5,
+            "observation_radius_m": 12.0
+          }
+        }
+      }
+    },
+    "flight": {
+      "gain": 0.9,
+      "max_speed_m_s": 16.0,
+      "max_vertical_m_s": 2.0,
+      "horizon_s": 0.8,
+      "radius_m": 0.55,
+      "altitude_band_m": 0.8,
+      "agl_m": 3.0,
+      "xy_offset_m": [
+        0,
+        0
+      ],
+      "command_duration_s": 0.1,
+      "adaptive_collision_steps": true,
+      "max_acceleration_m_s2": 4.0,
+      "motion_aware": true,
+      "control_step_s": 0.1,
+      "braking_acceleration_m_s2": 1.0,
+      "actuation_delay_s": 0.15,
+      "max_scan_age_s": 0.5,
+      "command_velocity_lead_m_s": 1.5,
+      "rate_limited_altitude_target": false,
+      "velocity_controller_gains": {
+        "kp": [
+          0.6,
+          0.6,
+          2.0
+        ],
+        "ki": [
+          0.0,
+          0.0,
+          2.0
+        ],
+        "kd": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "free_3d": true,
+      "route_clearance_margin_m": 0.25,
+      "route_replan_s": 3.0,
+      "route_horizon_m": 24.0,
+      "nominal_relative_height_m": 2.5,
+      "cooperative_route_radius_m": 10.0,
+      "cooperative_braking_radius_m": 16.0,
+      "obstacle_margin_m": 0.45,
+      "reject_blocked_route_start": true,
+      "remember_launch_floor": true
+    },
+    "controller_hz": 10.0,
+    "semantic_every_s": 0.0,
+    "roma_setting": "precise",
+    "resident_networks": true,
+    "memory_evaluation_decode": true,
+    "goal_selection": "Original fixed short-route coordinates, verified from the ground vehicle spawn.",
+    "tracking": {
+      "max_yaw_rate": 0.6,
+      "lookahead_m": 6.0,
+      "fallback_lookahead_m": [
+        3.0,
+        1.5,
+        0.75
+      ],
+      "hold_fallback_until_forward": true,
+      "adaptive_collision_steps": true,
+      "visible_lookahead": true,
+      "motion_aware": true,
+      "actuation_delay_s": 0.15,
+      "execution_horizon_s": 1.0,
+      "braking_acceleration_m_s2": 0.8,
+      "acceleration_m_s2": 1.5,
+      "continuous_turning": true,
+      "speed_envelope": {
+        "enabled": true,
+        "max_map_age_s": 2.0,
+        "stop_margin_m": 1.0,
+        "goal_stop_margin_m": 0.0,
+        "lateral_acceleration_m_s2": 1.8,
+        "unobserved_speed_m_s": 0.8,
+        "support_gap_m": 0.5,
+        "self_footprint_m": 0.6,
+        "control_period_s": 0.1,
+        "material_slow_speed_m_s": 1.0,
+        "wheel_braking_strip": {
+          "self_clearance_m": 0.625,
+          "lookahead_m": 26.0,
+          "wheel_half_track_m": 0.28,
+          "caution_grade": 0.22,
+          "crawl_m_s": 0.65,
+          "retreat_speed_m_s": 1.0,
+          "use_command_sweep_for_hard_clearance": true
+        }
+      },
+      "pivot_heading_rad": 0.85,
+      "adaptive_lookahead": {
+        "enabled": true,
+        "minimum_m": 1.2,
+        "time_s": 1.2,
+        "maximum_m": 4.5
+      },
+      "identified_yaw": {
+        "enabled": true,
+        "maximum_rad_s": 0.6,
+        "steering_speed_product": 2.0
+      },
+      "pivot_heading_gain": 1.2,
+      "rolling_turn_m_s": 0.45
+    },
+    "ground_planner": "astar",
+    "verify_residency": false,
+    "scout": {
+      "mode": "local_survey",
+      "metadata_period_s": 1.0,
+      "metadata_ttl_s": 12.0,
+      "corridor_m": 3.0,
+      "lookahead_m": 35.0,
+      "planning_cell_m": 1.5,
+      "ray_step_m": 0.3,
+      "occlusion_radius_m": 0.18,
+      "endpoint_margin_m": 0.6,
+      "candidate_forward_m": [
+        4.0,
+        8.0,
+        12.0
+      ],
+      "candidate_side_m": [
+        -3.0,
+        0.0,
+        3.0
+      ],
+      "candidate_max_separation_m": 24.0,
+      "switch_penalty": 0.02,
+      "travel_penalty": 0.015,
+      "min_dwell_s": 2.0,
+      "request_max_regions": 12,
+      "request_region_radius_m": 1.2,
+      "send_min_interval_s": 6.0,
+      "send_max_interval_s": 12.0,
+      "send_min_new_cells": 80,
+      "send_refresh_s": 20.0,
+      "send_probability_change": 0.25,
+      "send_max_points": 20000,
+      "send_min_probability": 0.0,
+      "semantic_byte_budget": 2400000,
+      "max_packet_bytes": 11000000,
+      "byte_budget_per_s": 3000000,
+      "byte_budget_burst": 11000000,
+      "shared_localization": "Per-vehicle odometry and registered relative observations for escort messages.",
+      "wire_format": "Semantic cloud, calibrated gravity and quantized class probabilities.",
+      "ground_sensor_height_m": 0.6,
+      "fixed_side_m": 2.0,
+      "enforce_task_envelope": true,
+      "transport_policy": "compact",
+      "ignore_byte_budget": false,
+      "surface_refresh_s": 8.0,
+      "surface_probability_change": 0.08,
+      "receiver_feedback": false,
+      "arrival_aware": true,
+      "arrival_speed_m_s": 5.0,
+      "yaw_speed_rad_s": 1.0,
+      "pipeline_allowance_s": 2.5,
+      "receiver_ttl_s": 30.0,
+      "ground_speed_floor_m_s": 0.5,
+      "ground_speed_bound_m_s": 6.0,
+      "air_speed_bound_m_s": 16.0,
+      "planning_lead_s": 0.0,
+      "deadline_slack_s": 0.0,
+      "value_horizon_s": 12.0,
+      "coupled_formation": false,
+      "formation_period_s": 0.1,
+      "formation_max_m": 3.0,
+      "formation_soft_m": 2.6,
+      "formation_margin_m": 0.3,
+      "formation_horizon_s": 0.4,
+      "ground_evidence_lease_s": 12.0,
+      "relative_tracking": false,
+      "view_offset_max_m": 16.0,
+      "wire_codec": "quant8_zstd_columns",
+      "forward_formation": true,
+      "follow_lead_m": 4.0,
+      "minimum_lead_m": 3.0,
+      "lag_hold_m": 0.5,
+      "require_aerial_evidence": false,
+      "send_every_observations": 3,
+      "dense_reachable_views": true,
+      "preserve_safe_waypoint": true,
+      "candidate_directions": 24,
+      "candidate_radii_m": [
+        2.0,
+        4.0,
+        6.0,
+        8.0,
+        10.0,
+        12.0
+      ],
+      "candidate_height_offsets_m": [
+        0.0,
+        -0.4,
+        0.4
+      ],
+      "catchup_enabled": false,
+      "catchup_enter_lag_m": 0.5,
+      "catchup_exit_lag_m": 0.5,
+      "catchup_enter_distance_m": 8.0,
+      "catchup_exit_distance_m": 3.0,
+      "catchup_recovery_dwell_s": 1.0,
+      "catchup_message_ttl_s": 0.5,
+      "catchup_prediction_s": 0.8,
+      "catchup_lead_m": 1.5,
+      "decision_goal_tolerance_m": 1.0,
+      "decision_forward_m": [
+        3.0,
+        6.0,
+        9.0
+      ],
+      "decision_side_m": [
+        -4.0,
+        -2.0,
+        0.0,
+        2.0,
+        4.0
+      ],
+      "decision_interruption_cost_s": 6.0,
+      "decision_flight_cost_scale": 0.15,
+      "decision_compute_cost_scale": 0.4,
+      "decision_min_net_value_s": 0.05,
+      "decision_max_regions": 40,
+      "expected_packet_bytes": 6200000.0,
+      "decision_communication_cost_scale": 0.15,
+      "geometry_workers": 4,
+      "forward_scout_enabled": false,
+      "forward_min_lead_m": 6.0,
+      "forward_max_lead_m": 10.0,
+      "forward_delay_s": 2.0,
+      "forward_lead_margin_m": 2.0,
+      "forward_path_ttl_s": 2.5,
+      "forward_view_ttl_s": 2.5,
+      "forward_terrain_period_s": 0.25,
+      "forward_ground_support_m": 1.5,
+      "forward_terrain_radius_m": 40.0,
+      "forward_side_m": 3.0,
+      "forward_recovered_lead_m": 3.0,
+      "forward_recovered_lateral_m": 5.0,
+      "future_tolerance_s": 0.02,
+      "review_region_ttl_s": 4.0,
+      "review_min_deadline_s": 8.0,
+      "review_acquisition_interval_s": 2.0,
+      "review_acquisition_attempts": 2,
+      "no_path_scout_enabled": false,
+      "no_path_goal_tolerance_m": 1.0,
+      "task_axis_scout_enabled": false,
+      "task_axis_max_cut_lateral_m": 3.0,
+      "no_path_rescue_enabled": false,
+      "retain_task_on_publish": true,
+      "packet_selection": "local_observation",
+      "survey": {
+        "length_m": 48.0,
+        "speed_m_s": 1.0
+      }
+    },
+    "quality_first": true,
+    "record_overview": true,
+    "comparison_modes": [
+      "full",
+      "compact_follow",
+      "autonomous"
+    ],
+    "persistent_archive": false,
+    "async_aerial_command": true,
+    "command_max_age_s": 1.0,
+    "publish_local_before_cooperation": true,
+    "min_throttle": -0.08,
+    "max_throttle": 0.16,
+    "speed_gain": 0.08,
+    "formation_deceleration_m_s2": 1.0,
+    "evaluation_milestones_m": [
+      0,
+      10,
+      20,
+      30,
+      40
+    ],
+    "evaluation_window_m": 10.0,
+    "deferred_evaluation": true,
+    "stable_ground_path": true,
+    "publish_ground_before_uav": true,
+    "local_navigation_snapshot": true,
+    "parallel_auxiliary_capture": true,
+    "record_navigation_trace": true,
+    "navigation_projection": true,
+    "brake_speed_gain": 0.15,
+    "record_ground_fov": true,
+    "record_stop_review": false,
+    "abort_ground_tilt_deg": 30.0,
+    "slow_ground_tilt_deg": 18.0,
+    "tilted_max_speed_m_s": 0.25,
+    "semantic_baseline": "configs/recording_semantic_baseline_v19_20261117.json",
+    "explicit_ground_brake": true,
+    "husky_dynamics": {
+      "engine_brake_effect": 0.01,
+      "wheel_brake_torque_nm": 150.0,
+      "max_engine_rpm": 1800.0,
+      "yaw_torque_multiplier": 2.5
+    },
+    "min_running_brake": 0.01,
+    "max_running_brake": 0.1,
+    "goal_validation": {
+      "search_step_m": 0.5,
+      "search_radius_m": 4.0,
+      "margin_m": 0.1,
+      "support_relief_m": 0.12,
+      "clearance_bottom_m": 0.12,
+      "rendered_surface_check": false,
+      "allowed_vegetation": {
+        "classes": [
+          2,
+          8,
+          18
+        ],
+        "maximum_height_m": 0.5
+      },
+      "retry_centered_occlusion": true,
+      "maximum_centered_candidates": 16
+    },
+    "physics_substeps": {
+      "step_s": 0.008333333333333333,
+      "max_steps": 60,
+      "max_delta_s": 0.5
+    },
+    "online_navigation": true,
+    "online_evaluation": false,
+    "record_period_s": 1.0,
+    "aerial_period_s": 2.0,
+    "pipeline_capture": true,
+    "working_map_radius_m": 0.0,
+    "working_map_prune_step_m": 2.0,
+    "record_cooperative_effects": false,
+    "prefetch_release_stage": "after_predict",
+    "fast_navigation_capture": true,
+    "encoding_workers": 4,
+    "ground_turn_control": {
+      "enabled": true,
+      "yaw_gain_rad_s": 0.64,
+      "stationary_yaw_gain_rad_s": 0.26,
+      "yaw_gain_blend_speed_m_s": 0.05,
+      "feedback_gain": 0.7,
+      "integral_gain": 0.25,
+      "steering_slew_per_s": 4.0,
+      "steering_speed_product": 2.0
+    },
+    "pose_yaw_prediction": true,
+    "translation_stop_deadband_m_s": 0.001,
+    "record_navigation_value": false,
+    "defer_navigation_value": true,
+    "atomic_lidar_transport": true,
+    "auto_render_navigation_review": true,
+    "ground_speed_control": {
+      "enabled": true,
+      "manual_gear": 1,
+      "speed_gain": 0.1,
+      "throttle_static": 0.04,
+      "throttle_feedforward_per_m_s": 0.015,
+      "max_throttle": 0.35,
+      "brake_gain": 0.15,
+      "min_brake": 0.01,
+      "max_brake": 0.25,
+      "stop_speed_m_s": 0.03,
+      "stop_timeout_s": 20.0,
+      "control_period_s": 0.1,
+      "steering_speed_product": 2.0
+    },
+    "long_route": {
+      "enabled": true,
+      "boundary_margin_m": 2.0,
+      "subgoal_tolerance_m": 1.0,
+      "advance_distance_m": 18.0,
+      "minimum_progress_m": 2.0,
+      "memory_cell_m": 3.0,
+      "memory_ttl_s": 180.0,
+      "revisit_penalty_m": 4.0,
+      "candidate_limit": 12,
+      "route_memory": {
+        "goal_observation": {
+          "stall_s": 8.0
+        }
+      },
+      "progress_recovery": {
+        "progress_m": 1.5,
+        "travel_m": 8.0,
+        "stall_s": 15.0,
+        "recovery_s": 35.0,
+        "revisit_cost": 6.0
+      },
+      "departure_cost": {
+        "turn_distance_m": 5.5,
+        "surrounding_radius_m": 2.0,
+        "surrounding_weight": 3.0,
+        "turn_weight": 2.5
+      },
+      "open_side": {
+        "look_m": 5.5,
+        "half_width_m": 4.0,
+        "minimum_difference": 0.15,
+        "minimum_observed_free": 0.2
+      },
+      "boundary_viewpoint": {
+        "radius_m": 5.5,
+        "lateral_weight": 0.95,
+        "enter_ratio": 2.2,
+        "clear_ratio": 1.75,
+        "hold_s": 8.0,
+        "respect_full_path": {
+          "missing_wait_s": 2.0
+        },
+        "retain_encounter_side": true,
+        "connect_to_station": true,
+        "stalled_ratio": 1.65
+      },
+      "supported_shortcut": {
+        "minimum_m": 2.5,
+        "minimum_ratio": 1.15,
+        "grade": 0.22,
+        "wheel_half_width_m": 0.28,
+        "extra_clearance_m": 0.25,
+        "finite_weight": 0.25,
+        "estimated_gain_s": 1.5,
+        "cost_ratio": 1.1,
+        "short_throat": {
+          "grade": 0.1,
+          "anchors": 8,
+          "rms_m": 0.055,
+          "max_length_m": 2.0,
+          "max_fraction": 0.25,
+          "body_half_length_m": 0.495,
+          "body_half_width_m": 0.289,
+          "heading_margin_deg": 15.0,
+          "height_spread_m": 0.12
+        },
+        "join_at_fractions": [
+          0.4,
+          0.55,
+          0.7,
+          0.85
+        ]
+      }
+    },
+    "sensors": "Ground semantic input uses camera-visible native LiDAR returns. Air uses its full native scan.",
+    "audit_sensor_coverage": true,
+    "registration_config": "configs/registration/config.json",
+    "record_semantic_fov": false,
+    "native_scan_runtime": {
+      "project": "runtime/engine/Inspection.uproject",
+      "library": "runtime/engine/Plugins/AirSim/Binaries/Linux/libUnrealEditor-AirSim.so",
+      "sha256": "f2d13c8ff93ecb65c06fc6b63662a6f3c6247863ba9b90fdfabbd68afd22de51"
+    }
+  },
+  "modes": {
+    "ground": {
+      "fusion": {
+        "mode": "current",
+        "library": "runtime/offroad/libsurface_evidence.so",
+        "terrain_projection": "independent_sweeps",
+        "navigation_layers_only": true,
+        "support_error_m": 0.2,
+        "aerial_ego_echo": {
+          "half_length_m": 0.495,
+          "half_width_m": 0.289,
+          "below_origin_m": 0.33,
+          "roof_m": 0.48,
+          "max_bracket_s": 0.3
+        }
+      },
+      "registration_runtime": {
+        "mode": "semantic_cloud",
+        "fixed_camera_mount": true,
+        "defer_ground_cloud": true,
+        "cloud": {
+          "yaw_batch": 8,
+          "bounded_refinement": true,
+          "max_gravity_error_deg": 1.0
+        },
+        "relative_position_yaw": true,
+        "receiver_derived_support": true,
+        "surface_rotation": true
+      },
+      "simulation_constraints": {
+        "seed": 20261120,
+        "bandwidth": {
+          "enabled": false,
+          "bytes_per_second": 10000000
+        },
+        "clock_sync": {
+          "enabled": false,
+          "min_abs_ms": 3.0,
+          "max_abs_ms": 5.0
+        },
+        "relative_position": {
+          "enabled": false,
+          "max_error_m": 0.2
+        }
+      }
+    },
+    "cooperative": {
+      "fusion": {
+        "mode": "current",
+        "library": "runtime/offroad/libsurface_evidence.so",
+        "terrain_projection": "independent_sweeps",
+        "navigation_layers_only": true,
+        "support_error_m": 0.2,
+        "aerial_ego_echo": {
+          "half_length_m": 0.495,
+          "half_width_m": 0.289,
+          "below_origin_m": 0.33,
+          "roof_m": 0.48,
+          "max_bracket_s": 0.3
+        }
+      },
+      "registration_runtime": {
+        "mode": "semantic_cloud",
+        "fixed_camera_mount": true,
+        "defer_ground_cloud": true,
+        "cloud": {
+          "yaw_batch": 8,
+          "bounded_refinement": true,
+          "max_gravity_error_deg": 1.0
+        },
+        "relative_position_yaw": true,
+        "receiver_derived_support": true,
+        "surface_rotation": true
+      },
+      "simulation_constraints": {
+        "seed": 20261120,
+        "bandwidth": {
+          "enabled": true,
+          "bytes_per_second": 2000000
+        },
+        "clock_sync": {
+          "enabled": true,
+          "min_abs_ms": 3.0,
+          "max_abs_ms": 5.0
+        },
+        "relative_position": {
+          "enabled": true,
+          "max_error_m": 0.2,
+          "min_error_m": 0.18
+        }
+      },
+      "escort": {
+        "lead_m": 2.0,
+        "recall_at_m": 7.0,
+        "limit_m": 8.0,
+        "return_lead_m": 1.5,
+        "resume_at_m": 5.5,
+        "message_period_s": 0.2,
+        "max_message_age_s": 1.2,
+        "flight_max_speed_m_s": 4.5,
+        "obstacle_routing": "all_returns_3d_v4",
+        "motion_lead": {
+          "history_s": 1.25,
+          "near_lead_m": 0.5,
+          "slow_m_s": 0.25,
+          "forward_m_s": 1.0,
+          "turn_deg": 18.0
+        }
+      }
+    }
+  },
+  "aircraft_assistance": {
+    "lookahead_m": 12.0,
+    "half_width_m": 3.0,
+    "cell_m": 1.0,
+    "height_change_m": 0.35,
+    "changed_fraction": 0.25,
+    "min_changed_cells": 5,
+    "advance_m": 2.0,
+    "turn_deg": 18.0,
+    "max_silence_s": 4.5,
+    "keyframe_s": 12.0,
+    "window_margin_m": 4.0,
+    "max_scan_age_s": 1.5,
+    "future_tolerance_s": 0.02
+  }
+}

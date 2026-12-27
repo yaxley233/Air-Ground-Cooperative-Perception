@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uav-ugv-fusion"
+version = "0.1.0"
+description = "Air–ground cooperative perception and online traversability mapping"
+requires-python = ">=3.11,<3.13"
+dependencies = ["numpy>=1.24", "scipy>=1.10", "Pillow>=10", "small_gicp==1.0.1", "msgpack>=1"]
+
+[project.optional-dependencies]
+simulation = ["torch>=2.7,<3", "opencv-python-headless>=4.8", "psutil>=5.9", "matplotlib>=3.7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

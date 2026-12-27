@@ -1,0 +1,161 @@
+{
+  "routes": {
+    "slope": {
+      "spawn": {
+        "Husky1": {
+          "X": -29,
+          "Y": -40,
+          "Z": 3.28078125,
+          "Yaw": 0
+        },
+        "Drone1": {
+          "X": -32.0,
+          "Y": -41.5,
+          "Z": 2.6,
+          "Yaw": 0
+        }
+      },
+      "goals_world_xyz_m": [
+        [
+          1184,
+          -939,
+          -0.5546875
+        ],
+        [
+          1198,
+          -942,
+          -0.96875
+        ],
+        [
+          1212,
+          -939,
+          -1.4453125
+        ]
+      ],
+      "goal_offsets_body_xy_m": [
+        [
+          13.0,
+          1.0
+        ],
+        [
+          27.0,
+          -2.0
+        ],
+        [
+          41.0,
+          1.0
+        ]
+      ],
+      "mission_contract": {
+        "route_id": "slope",
+        "goals": 3,
+        "goal_tolerance_xy_m": 1.0,
+        "nominal_polyline_length_m": 41.67404693695801,
+        "layout_revision": "ridge_forest_v1",
+        "total_scope": "Sequential stops on the selected route."
+      }
+    },
+    "pass": {
+      "spawn": {
+        "Husky1": {
+          "X": 24,
+          "Y": -5,
+          "Z": 3.933125,
+          "Yaw": 180
+        },
+        "Drone1": {
+          "X": 27.0,
+          "Y": -3.5,
+          "Z": 3.39296875,
+          "Yaw": 180
+        }
+      },
+      "goals_world_xyz_m": [
+        [
+          1209,
+          -902,
+          -0.0859375
+        ],
+        [
+          1193,
+          -906,
+          0.1796875
+        ]
+      ],
+      "goal_offsets_body_xy_m": [
+        [
+          15.0,
+          -2.9999999999999982
+        ],
+        [
+          31.0,
+          1.0000000000000038
+        ]
+      ],
+      "mission_contract": {
+        "route_id": "pass",
+        "goals": 2,
+        "goal_tolerance_xy_m": 1.0,
+        "nominal_polyline_length_m": 31.789481043248998,
+        "layout_revision": "ridge_forest_v1",
+        "total_scope": "Sequential stops on the selected route."
+      }
+    },
+    "gully": {
+      "spawn": {
+        "Husky1": {
+          "X": -21,
+          "Y": 29,
+          "Z": 4.75734375,
+          "Yaw": 20
+        },
+        "Drone1": {
+          "X": -23.306047647369223,
+          "Y": 26.56440063884413,
+          "Z": 4.055829903725632,
+          "Yaw": 20
+        }
+      },
+      "goals_world_xyz_m": [
+        [
+          1191,
+          -866,
+          0.3125
+        ],
+        [
+          1203,
+          -857,
+          0.12109375
+        ],
+        [
+          1217,
+          -860,
+          0.8203125
+        ]
+      ],
+      "goal_offsets_body_xy_m": [
+        [
+          12.986412166059244,
+          0.5942213840215178
+        ],
+        [
+          27.340904905421162,
+          4.9472132511866675
+        ],
+        [
+          39.47054116644688,
+          -2.660146617730419
+        ]
+      ],
+      "mission_contract": {
+        "route_id": "gully",
+        "goals": 3,
+        "goal_tolerance_xy_m": 1.0,
+        "nominal_polyline_length_m": 42.317821063276355,
+        "layout_revision": "ridge_forest_v1",
+        "total_scope": "Sequential stops on the selected route."
+      }
+    }
+  },
+  "scene_map": "/Game/RidgeForest/RidgeForest"
+}

@@ -1,0 +1,9 @@
+{
+  "association": {"radius_m": 0.20, "height_m": 0.09, "merge_m": 0.10},
+  "min_neighbors": 2,
+  "min_samples": 12,
+  "min_air_share": 0.30,
+  "min_air_reliability": 0.60,
+  "max_air_weight": 0.88,
+  "max_age_s": 3.0
+}

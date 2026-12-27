@@ -1,0 +1,21 @@
+{
+  "simulation_constraints": {
+    "seed": 20261120,
+    "bandwidth": {
+      "enabled": false,
+      "bytes_per_second": 10000000
+    },
+    "clock_sync": {
+      "enabled": false,
+      "min_abs_ms": 3.0,
+      "max_abs_ms": 5.0
+    },
+    "relative_position": {
+      "enabled": true,
+      "max_error_m": 0.2,
+      "min_error_m": 0.18,
+      "inject_error": false
+    }
+  },
+  "ignore_byte_budget": true
+}

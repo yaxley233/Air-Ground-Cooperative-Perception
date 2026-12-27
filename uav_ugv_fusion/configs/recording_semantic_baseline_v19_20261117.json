@@ -1,0 +1,318 @@
+{
+  "schema": "fusion-continuous-semantic-baseline-v1",
+  "source_run_id": "extreme_offroad_20261117_v1",
+  "files": [
+    {
+      "path": "scripts/teleop/live_labels.py",
+      "bytes": 10111,
+      "sha256": "15504008e2b439ceae8c75dccc68a2958c85b5dbbfb54a47681728579327ac8a"
+    },
+    {
+      "path": "scripts/label_render_snapshot.py",
+      "bytes": 4103,
+      "sha256": "345cc22c2995eeb7a4fbdffaf5404491676212f2417105e484d09e8634b13173"
+    },
+    {
+      "path": "src/uav_ugv_fusion/render_labels.py",
+      "bytes": 8741,
+      "sha256": "ce21b9448e3f3d2f9dc1b37c3740cb807dfb0eb63a0e7a2b5cbd37541d3f5d5d"
+    },
+    {
+      "path": "configs/render_label_rules.json",
+      "bytes": 2981,
+      "sha256": "af63fbd5ad20fd73c0d21d0f4271bd2362aa7e83f03702e377e3684b58ce8cb7"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/SemanticCapture.cpp",
+      "bytes": 41925,
+      "sha256": "ea6adcc32e5d28e81634d4bfab721f8a146c4a9649e62cad87ee093c5ba0367b"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/SemanticCapture.h",
+      "bytes": 97,
+      "sha256": "3e2569b50e84366a64783ef03bf24685fa39e6533093f788b0a16b503a6ec859"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/RuntimeLabelExport.cpp",
+      "bytes": 19883,
+      "sha256": "a934579fc343c61bc1471e41401cbf7136057381ecf403e385549cdc579bc9a2"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Binaries/Linux/libUnrealEditor-RuntimeLabelExport.so",
+      "bytes": 878760,
+      "sha256": "d803572a623f362220267212a7363506f44331fb3e7110fdf81254dc03257d6f"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/StreamedRockPhysics.cpp",
+      "bytes": 19654,
+      "sha256": "5a650bff0d200efd92e0458e376686b98646d4aa1deba914f9b0750e03f68fae"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/StreamedRockPhysics.h",
+      "bytes": 507,
+      "sha256": "9ee446057a30fdb610c3b67ffd889d4ef2ba1a003ae168308699b07b8d2251a7"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/VehicleStateCapture.cpp",
+      "bytes": 13495,
+      "sha256": "7f7cec8443dcc0515d9274c7c912c7a7668d98a927b8be16398a07fe6a2a4c84"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/VehicleStateCapture.h",
+      "bytes": 306,
+      "sha256": "b502ee2c6bcd915993d1bdf2d2b2513272beae73ece701106dd1968caac84b2b"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/AssetSourceInspection.cpp",
+      "bytes": 6340,
+      "sha256": "27dad28505865b19a99856165d83a160a20ae19544770919a6169cad1479f413"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/RigidVegetation.cpp",
+      "bytes": 15229,
+      "sha256": "d4a9eeeba317ed2e297de05eba461d49a726bae6408fd59493ca1e64eab6df56"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/RigidVegetation.h",
+      "bytes": 524,
+      "sha256": "2340ab76fa1f0f25e3945f15bf9090d30a60235787d7938d57bd2a7bbf52ec36"
+    },
+    {
+      "path": "src/uav_ugv_fusion/scene_source_audit.py",
+      "bytes": 3289,
+      "sha256": "4044cb987586654a43ffd86267dde1e8e39cd982a41fa0b58cff6b3db3440e44"
+    },
+    {
+      "path": "scripts/decode_recording_offline.py",
+      "bytes": 2824,
+      "sha256": "dbfad834c8656f58465b53715b137768c04db0fbad511bdeb4cd183ccd77fb80"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/NaturalSceneReference.cpp",
+      "bytes": 18169,
+      "sha256": "c323ee8931b9aa7965fb554cc2f92920fe0c9468d28eda0d12f1b9e02a982624"
+    },
+    {
+      "path": "src/uav_ugv_fusion/small_rock_policy.py",
+      "bytes": 2173,
+      "sha256": "79ddaf4992fe17528687096a570030a249e9028094dea85d6c93237fc755e9bc"
+    },
+    {
+      "path": "configs/small_rock_interaction_policy_v1_20260927.json",
+      "bytes": 999,
+      "sha256": "b17cc0dff51843db8581c742b402366c5b182834176ba381a1a773fdb13a3416"
+    },
+    {
+      "path": "scripts/streamed_rock_reference.py",
+      "bytes": 12113,
+      "sha256": "60738a2d92e39aa0c9e4b5ce923e234b0929f39b1562a108786b513fd100283e"
+    },
+    {
+      "path": "scripts/natural_scene_reference.py",
+      "bytes": 11987,
+      "sha256": "f9ced9991391ba2a9c183978676c38782196e0bfa52d1b213cf94adba3d747b3"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Plugins/AirSim/Source/UnrealSensors/UnrealLidarSensor.cpp",
+      "bytes": 16887,
+      "sha256": "f6b24f601bdb6e514b2b59c0625d9291568cf1b34a532e432b98b219b1afb703"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Plugins/AirSim/Source/UnrealSensors/UnrealLidarSensor.h",
+      "bytes": 2984,
+      "sha256": "675e1ef2ac9f2e39cfde9a64129c9afe86450b4ad5ead9e4f9449ec70df8216e"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Plugins/AirSim/Binaries/Linux/libUnrealEditor-AirSim.so",
+      "bytes": 5987992,
+      "sha256": "e667f08ea988a7e75f1adcc7e1ac8a915f43bf8c9a0cdf79e07520ae1993a45a"
+    },
+    {
+      "path": "scripts/unreal/patch_lidar_recording.py",
+      "bytes": 9834,
+      "sha256": "dece4d532cfe3181e85e0ec5a8f5574a8f70e4d7f360c5d0a83466b945d6b74e"
+    },
+    {
+      "path": "scripts/start_manual_recording.py",
+      "bytes": 26088,
+      "sha256": "ddaa4069486dacb1ff21367b781540dbef579c84b271a3556f5db814a4d286a1"
+    },
+    {
+      "path": "configs/vegetation_interaction_policy_v3_20261004.json",
+      "bytes": 4125,
+      "sha256": "23c22f92c67bc8f2ca1e876561324290e51ee58e9e56a7df1483034609e3096d"
+    },
+    {
+      "path": "scripts/vehicle_source_reference.py",
+      "bytes": 11624,
+      "sha256": "4beb570aa773fc0b29cbab95236c488d3fdcf6c590891ec772ed336649529ba6"
+    },
+    {
+      "path": "scripts/unreal/patch_surface_lidar.py",
+      "bytes": 3176,
+      "sha256": "80bced92afb5028c91b666ca5f1cfaf907cdea7de3f71cd0234ff0be36fc7fd7"
+    },
+    {
+      "path": "scripts/unreal/render_lidar/SurfaceLidar.cpp",
+      "bytes": 27165,
+      "sha256": "87b3b916ba1db7ba660f77a30a6eee36c819e51ec9e43eeb45ec0a08c5d2c2b4"
+    },
+    {
+      "path": "scripts/unreal/render_lidar/SurfaceLidar.h",
+      "bytes": 1089,
+      "sha256": "46c1bb7dc58b27cb3577ebcf4420bb021523a8d4b2ad0255a9abdefc6659cbdd"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Plugins/AirSim/Source/UnrealSensors/SurfaceLidar.cpp",
+      "bytes": 27165,
+      "sha256": "87b3b916ba1db7ba660f77a30a6eee36c819e51ec9e43eeb45ec0a08c5d2c2b4"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Plugins/AirSim/Source/UnrealSensors/SurfaceLidar.h",
+      "bytes": 1089,
+      "sha256": "46c1bb7dc58b27cb3577ebcf4420bb021523a8d4b2ad0255a9abdefc6659cbdd"
+    },
+    {
+      "path": "scripts/start_manual_recording_ready.sh",
+      "bytes": 1325,
+      "sha256": "e55f9567d58c80e8d0aa96e76b147af7c10b3e5976ec6572f68969901d16b144"
+    },
+    {
+      "path": "configs/lidar_surface_settings_v1_20261008.json",
+      "bytes": 4931,
+      "sha256": "dc9be9cdc16ce949359036f6c361a6a1d8e3193f7a84cc39017941f7bebbd9e6"
+    },
+    {
+      "path": "src/uav_ugv_fusion/collection_contract.py",
+      "bytes": 2605,
+      "sha256": "02fddcfca54932e0aa108cfd0fb749810fc49a125dc7351d0d1351f0021f6362"
+    },
+    {
+      "path": "scripts/resample_recorded_trajectories.py",
+      "bytes": 22241,
+      "sha256": "181ed6e74c65c0cb6e5d40d5853b8b05f8d05f14aef547494ed053abf90ad919"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Plugins/AirSim/Source/AirSim.Build.cs",
+      "bytes": 5828,
+      "sha256": "4a83ff22e1753c6cf6ddf055a33ef2bbe5d563c34795234a1fd7161ff33885d6"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/ControlledScene.cpp",
+      "bytes": 21046,
+      "sha256": "dc0758b276510a936cde6f12546a5d7c88845c79b311338ce0554380edf34f1e"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/ControlledScene.h",
+      "bytes": 96,
+      "sha256": "ae26f3e4ba28f54aef31615728037a764d98a93f202ca2e73e7c6794c4e82a93"
+    },
+    {
+      "path": "artifacts/scene_labels/inspection/Plugins/AirSim/Source/Vehicles/SkidSteer/SkidVehiclePawnApi.cpp",
+      "bytes": 6771,
+      "sha256": "7b9af14a0a7e0f210e1afc53e5ddd04e2042a53b424109b7a22df5f563c71950"
+    },
+    {
+      "path": "src/uav_ugv_fusion/engine_process.py",
+      "bytes": 647,
+      "sha256": "186cf6171a4966148f873b3efa8b51c29e32825c9558ffe2dfe84d8f6703c9fd"
+    },
+    {
+      "path": "scripts/freeze_scene_capsule.py",
+      "bytes": 8337,
+      "sha256": "c64900878bd0e585320286f1444e356ceed4217893e36562411e013f3367ff9a"
+    },
+    {
+      "path": "scripts/open_hercules_terrain.sh",
+      "bytes": 2402,
+      "sha256": "4e677ad15ec2563534d350f5882c90c9ed9e976503804d55d6c4efd18ef6e9b1"
+    },
+    {
+      "path": "scripts/keyboard_hercules.py",
+      "bytes": 26659,
+      "sha256": "b9aaffca51e702636681bdf18582a16445c0b5826137ae8fcbd34e5f45a13951"
+    },
+    {
+      "path": "scripts/diagnose_ground_speed.py",
+      "bytes": 12182,
+      "sha256": "3aa6a5105731c516212cbdc669b3b36d7875e94424c66d781755c208e2fa4c69"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/FenceRemoval.cpp",
+      "bytes": 5441,
+      "sha256": "7916364de5af0df7cc468eac9ca0856532f8656e12d86e10ed89b52c3c96a924"
+    },
+    {
+      "path": "scripts/unreal/RuntimeLabelExport/FenceRemoval.h",
+      "bytes": 64,
+      "sha256": "3d659794e5c01ff785c46f4ceea55914399e44f4161f44d19d9e740fbfd89f86"
+    }
+  ],
+  "cameras": {
+    "Drone1": {
+      "X": 0,
+      "Y": 0,
+      "Z": 0.15,
+      "Roll": 0,
+      "Pitch": -15,
+      "Yaw": 0,
+      "CaptureSettings": [
+        {
+          "ImageType": 0,
+          "Width": 1504,
+          "Height": 960,
+          "FOV_Degrees": 90,
+          "MotionBlurAmount": 0
+        },
+        {
+          "ImageType": 1,
+          "Width": 1504,
+          "Height": 960,
+          "FOV_Degrees": 90
+        },
+        {
+          "ImageType": 5,
+          "Width": 1504,
+          "Height": 960,
+          "FOV_Degrees": 90
+        }
+      ]
+    },
+    "Husky1": {
+      "X": 0.5,
+      "Y": 0,
+      "Z": -0.5,
+      "Roll": 0,
+      "Pitch": 0,
+      "Yaw": 0,
+      "CaptureSettings": [
+        {
+          "ImageType": 0,
+          "Width": 1504,
+          "Height": 960,
+          "FOV_Degrees": 90,
+          "MotionBlurAmount": 0
+        },
+        {
+          "ImageType": 1,
+          "Width": 1504,
+          "Height": 960,
+          "FOV_Degrees": 90
+        },
+        {
+          "ImageType": 5,
+          "Width": 1504,
+          "Height": 960,
+          "FOV_Degrees": 90
+        }
+      ]
+    }
+  },
+  "quality_gate": {
+    "near_range_m": 20,
+    "max_near_unknown_fraction": 0.01,
+    "max_near_depth_mismatch_fraction": 0.01,
+    "depth_absolute_tolerance_m": 0.01,
+    "depth_relative_tolerance": 0.0001
+  }
+}
